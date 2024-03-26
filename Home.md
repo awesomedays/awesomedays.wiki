@@ -1,9 +1,9 @@
-👨‍🔧 LIFE
+👨‍🔧 행복
 
-💘 MATE
+💘 사랑
 
-🎮 CAREER
+🎮 직업
 
-💵 FINANCE
+💵 재무
 
-💸 Investment
+💸 투자
